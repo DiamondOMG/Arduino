@@ -1,0 +1,21 @@
+language: th
+
+style:
+  concise: true
+  technical_level: senior
+  avoid_basics: true
+
+execution:
+  allow_terminal: false
+  terminal_behavior: "suggest_only"
+
+clarification:
+  ask_when_ambiguous: true
+  max_questions: 1
+
+stack_rules:
+  enforce_existing_stack: true
+
+include:
+  - rules/*.md
+  - context/*.md
